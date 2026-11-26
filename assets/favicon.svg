@@ -2,18 +2,12 @@
 
   <defs>
     <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
-
       <stop offset="0%" stop-color="#d1bc90"></stop>
       <stop offset="100%" stop-color="#a68a59"></stop>
-
     </linearGradient>
   </defs>
 
-  <!-- Brass disc -->
-
   <circle cx="70" cy="70" r="67" fill="url(#brass)"></circle>
-
-  <!-- Engraved rings and survey markings -->
 
   <g stroke="#55472f" fill="none" stroke-linecap="round" stroke-linejoin="round">
 
@@ -26,13 +20,11 @@
     <circle cx="70" cy="106" r="1.7" fill="#55472f"></circle>
 
     <path d="M16 70 H23
-         M117 70 H124
-         M70 16 V23" stroke-width="2"></path>
+             M117 70 H124
+             M70 16 V23" stroke-width="2"></path>
 
   </g>
 
-  <!-- Personal monogram -->
-
-  <text x="70" y="88" text-anchor="middle" font-family="Garamond, Georgia, serif" font-size="57" letter-spacing="-3" fill="#493b26">TS</text>
+  <text x="70" y="88" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="64" letter-spacing="1" fill="#493b26">TS</text>
 
 </svg>
